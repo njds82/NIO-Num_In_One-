@@ -1,0 +1,12 @@
+[workspace]
+members = [
+    "nio-core",
+    "nio-daemon",
+    "nio-android",
+]
+
+[workspace.package]
+version = "0.1.0"
+edition = "2021"
+authors = ["NIO Team"]
+license = "MIT"

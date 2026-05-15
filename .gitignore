@@ -1,0 +1,20 @@
+# Rust / Cargo
+/target
+**/target
+**/debug/
+
+# Build outputs
+Cargo.lock.bak
+
+# IDE / Editor
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log

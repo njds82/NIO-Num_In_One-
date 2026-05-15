@@ -1,0 +1,14 @@
+[Unit]
+Description=num-in-one sync daemon
+After=network.target bluetooth.target
+
+[Service]
+Type=notify
+ExecStart=/usr/local/bin/nio-daemon
+Restart=on-failure
+RestartSec=5
+Environment=RUST_LOG=info
+WatchdogSec=30
+
+[Install]
+WantedBy=default.target
